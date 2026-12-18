@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>인생로그 · 나만의 인생 시뮬레이션</title>
+  <link rel="stylesheet" href="style.css" />
+  <header>
+    <div class="wrap">
+      <strong
+        ><svg viewBox="0 0 16 16" shape-rendering="crispEdges">
+          <path
+            fill="#55e9b1"
+            d="M1 4h4v1h2v2h1V4h2V3h5v4h-1v1h-2v1H9v5H7v-4H4V9H2V8H1Z"
+          />
+          <path fill="#baffce" d="M1 4h4v1H1zm9-1h5v1h-5z" /></svg
+        >인생로그</strong
+      >
+      <nav id="nav"></nav>
+      <div id="tools"></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <aside id="profile"></aside>
+    <section>
+      <article>
+        <canvas width="480" height="180"></canvas>
+        <div id="scene"></div>
+      </article>
+      <div id="story"></div>
+    </section>
+  </main>
+  <dialog></dialog>
+  <div id="toast" role="status"></div>
+  <script src="icons.js"></script>
+  <script src="art.js"></script>
+  <script src="game.js"></script>
+</html>
